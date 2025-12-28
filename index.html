@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nature of Yelbong Homestay - A serene retreat in Kalimpong, West Bengal. Experience nature, adventure, and authentic local hospitality.">
+    <title>Nature of Yelbong Homestay | Kalimpong, West Bengal</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <span class="logo-icon">🌲</span>
+                    <span class="logo-text">Nature of Yelbong</span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#accommodations" class="nav-link">Rooms</a></li>
+                    <li><a href="#activities" class="nav-link">Activities</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <button class="book-btn" onclick="scrollToContact()">Book Now</button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero" style="background-image: url('assets/main.jpg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">Escape to Nature</span>
+                <span class="title-line">Experience Serenity</span>
+            </h1>
+            <p class="hero-subtitle">A tranquil retreat in the heart of Kalimpong's pristine wilderness</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('activities')">Explore Activities</button>
+                <button class="btn btn-secondary" onclick="scrollToContact()">Book Your Stay</button>
+            </div>
+        </div>
+        <!-- <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div> -->
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Welcome</span>
+                <h2 class="section-title">Discover Yelbong</h2>
+                <p class="section-subtitle">Where nature meets comfort</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="lead">Nature of Yelbong Homestay is a serene retreat located in the tranquil village of Yelbong, Kalimpong, West Bengal. Surrounded by lush forests and rugged Himalayan landscapes, this homestay offers a peaceful escape for nature enthusiasts and adventure seekers alike.</p>
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <div class="feature-icon">🏔️</div>
+                            <h3>Himalayan Views</h3>
+                            <p>Breathtaking mountain landscapes</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🌿</div>
+                            <h3>Pristine Nature</h3>
+                            <p>Untouched forests and wildlife</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🏡</div>
+                            <h3>Authentic Stay</h3>
+                            <p>Traditional wooden interiors</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">❤️</div>
+                            <h3>Warm Hospitality</h3>
+                            <p>Local culture and cuisine</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accommodations Section -->
+    <section id="accommodations" class="accommodations">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Stay</span>
+                <h2 class="section-title">Comfortable Accommodations</h2>
+                <p class="section-subtitle">Rustic charm meets modern comfort</p>
+            </div>
+            <div class="rooms-grid">
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="assets/roomstructure1.webp" alt="Double Room" loading="lazy">
+                    </div>
+                    <div class="room-content">
+                        <h3>Double Room</h3>
+                        <p>Traditional wooden interiors with attached western-style bathroom and hot water facilities.</p>
+                        <ul class="room-features">
+                            <li>✓ Hot water</li>
+                            <li>✓ Wi-Fi</li>
+                            <li>✓ Room heater</li>
+                            <li>✓ Tea/coffee maker</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="assets/roomstructure2.webp" alt="Single Room" loading="lazy">
+                    </div>
+                    <div class="room-content">
+                        <h3>Single Room</h3>
+                        <p>Spacious single-bedded rooms perfect for individuals, with all modern amenities.</p>
+                        <ul class="room-features">
+                            <li>✓ Hot water</li>
+                            <li>✓ Wi-Fi</li>
+                            <li>✓ Room heater</li>
+                            <li>✓ Tea/coffee maker</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="assets/roomstructure3.webp" alt="Room Interior" loading="lazy">
+                    </div>
+                    <div class="room-content">
+                        <h3>Room Interior</h3>
+                        <p>Comfortable and cozy rooms with traditional wooden interiors and modern amenities.</p>
+                        <ul class="room-features">
+                            <li>✓ Hot water</li>
+                            <li>✓ Wi-Fi</li>
+                            <li>✓ Room heater</li>
+                            <li>✓ Tea/coffee maker</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="assets/washroom.jpg" alt="Bathroom Facility" loading="lazy">
+                    </div>
+                    <div class="room-content">
+                        <h3>Bathroom Facility</h3>
+                        <p>Attached western-style bathrooms with hot water facilities available 24/7.</p>
+                        <ul class="room-features">
+                            <li>✓ Hot water 24/7</li>
+                            <li>✓ Western-style</li>
+                            <li>✓ Clean & Modern</li>
+                            <li>✓ Attached</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="amenities-section">
+                <h3>All Rooms Include</h3>
+                <div class="amenities-grid">
+                    <div class="amenity-item">
+                        <span class="amenity-icon">🚿</span>
+                        <span>Attached Bathrooms</span>
+                    </div>
+                    <div class="amenity-item">
+                        <span class="amenity-icon">🔥</span>
+                        <span>Hot Water 24/7</span>
+                    </div>
+                    <div class="amenity-item">
+                        <span class="amenity-icon">📶</span>
+                        <span>Wi-Fi Connectivity</span>
+                    </div>
+                    <div class="amenity-item">
+                        <span class="amenity-icon">🌡️</span>
+                        <span>Room Heaters</span>
+                    </div>
+                    <div class="amenity-item">
+                        <span class="amenity-icon">☕</span>
+                        <span>Tea/Coffee Makers</span>
+                    </div>
+                    <div class="amenity-item">
+                        <span class="amenity-icon">🅿️</span>
+                        <span>Parking Facilities</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activities Section -->
+    <section id="activities" class="activities">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Adventure</span>
+                <h2 class="section-title">Activities & Experiences</h2>
+                <p class="section-subtitle">Something for everyone</p>
+            </div>
+            <div class="activities-grid">
+                <div class="activity-card" data-category="nature">
+                    <div class="activity-icon">🏞️</div>
+                    <h3>Guided Treks</h3>
+                    <p>Explore Yelbong River Canyon, forest trails, and discover hidden waterfalls</p>
+                </div>
+                <div class="activity-card" data-category="water">
+                    <div class="activity-icon">💧</div>
+                    <h3>Waterfalls</h3>
+                    <p>Visit Rainbow Waterfall and Three-Step Waterfall - nature's hidden gems</p>
+                </div>
+                <div class="activity-card" data-category="wildlife">
+                    <div class="activity-icon">🦋</div>
+                    <h3>Wildlife Watching</h3>
+                    <p>Bird and butterfly watching in rich biodiversity areas</p>
+                </div>
+                <div class="activity-card" data-category="adventure">
+                    <div class="activity-icon">🧗</div>
+                    <h3>Adventure Sports</h3>
+                    <p>Ziplining and rappelling for thrill-seekers</p>
+                </div>
+                <div class="activity-card" data-category="culture">
+                    <div class="activity-icon">🚶</div>
+                    <h3>Village Walks</h3>
+                    <p>Experience local life and traditions</p>
+                </div>
+                <div class="activity-card" data-category="evening">
+                    <div class="activity-icon">🔥</div>
+                    <h3>Evening Activities</h3>
+                    <p>Campfires, BBQ, and stargazing under clear skies</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dining Section -->
+    <section class="dining">
+        <div class="container">
+            <div class="dining-content">
+                <div class="dining-text">
+                    <span class="section-tag">Cuisine</span>
+                    <h2 class="section-title">Traditional Dining</h2>
+                    <p>Experience authentic local flavors with meals prepared from fresh, organic, locally sourced ingredients. Our full meal plan includes:</p>
+                    <ul class="dining-list">
+                        <li>Welcome drinks upon arrival</li>
+                        <li>Hearty breakfasts</li>
+                        <li>Traditional lunch</li>
+                        <li>Evening snacks</li>
+                        <li>Delicious dinner</li>
+                    </ul>
+                    <p class="dining-note">Both vegetarian and non-vegetarian options available. Enjoy campfires and optional BBQ setups in the evenings.</p>
+                </div>
+                <div class="dining-visual">
+                    <div class="dining-images">
+                        <img src="assets/local-food.jpg" alt="Local Cuisine" class="dining-img" loading="lazy">
+                        <img src="assets/local-food2.jpg" alt="Traditional Food" class="dining-img" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Gallery</span>
+                <h2 class="section-title">Natural Beauty</h2>
+                <p class="section-subtitle">Capturing moments in paradise</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="assets/canyon1.jpg" alt="Yelbong River Canyon" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/canyon2.jpg" alt="Canyon View" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/canyon3.jpg" alt="River Canyon" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/canyon4.jpg" alt="Canyon Landscape" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/canyon5.jpg" alt="Canyon Scenery" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/river.jpg" alt="River View" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/camp-site.jpg" alt="Camp Site" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/camp-site-2.jpg" alt="Camping Area" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/homestay2.jpg" alt="Homestay View" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/homestay3.jpg" alt="Homestay Exterior" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/others.jpg" alt="Nature View" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/others2.jpg" alt="Scenic View" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location">
+        <div class="container">
+            <div class="location-content">
+                <div class="location-info">
+                    <span class="section-tag">Location</span>
+                    <h2 class="section-title">How to Reach</h2>
+                    <div class="location-details">
+                        <div class="location-item">
+                            <h4>📍 Address</h4>
+                            <p>Yelbong Village, Kalimpong, West Bengal, India</p>
+                        </div>
+                        <div class="location-item">
+                            <h4>🚗 By Road</h4>
+                            <p>Accessible via Bagrakote. Final 4km on foot or by 4x4 vehicle</p>
+                        </div>
+                        <div class="location-item">
+                            <h4>🚂 By Train</h4>
+                            <p>Nearest station: New Mal Junction (18km away)</p>
+                        </div>
+                        <div class="location-item">
+                            <h4>⏱️ Travel Time</h4>
+                            <p>Approximately 2.5 hours from Siliguri</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="location-map">
+                    <div class="map-placeholder">
+                        <span class="map-icon">🗺️</span>
+                        <p>Map View</p>
+                        <small>Yelbong, Kalimpong, West Bengal</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get in Touch</span>
+                <h2 class="section-title">Book Your Stay</h2>
+                <p class="section-subtitle">We're here to help you plan your perfect getaway</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">📧</div>
+                        <h3>Email</h3>
+                        <a href="mailto:sharmajosephslg.com">sharmajosephslg.com</a>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">📞</div>
+                        <h3>Phone</h3>
+                        <a href="tel:+918250847197">+91 70745 13587</a>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">🌐</div>
+                        <h3>Website</h3>
+                        <a href="https://www.yelbong.org" target="_blank">yelbong.org</a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Your Phone">
+                        </div>
+                        <div class="form-group">
+                            <input type="date" id="checkin" name="checkin" placeholder="Check-in Date" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="date" id="checkout" name="checkout" placeholder="Check-out Date" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="4" placeholder="Your Message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Nature of Yelbong</h3>
+                    <p>A serene retreat in the heart of Kalimpong's pristine wilderness. Experience nature, adventure, and authentic local hospitality.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#accommodations">Accommodations</a></li>
+                        <li><a href="#activities">Activities</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>📧 sharmajosephslg.com</li>
+                        <li>📞 +91 70745 13587</li>
+                        <li>📍 Yelbong, Kalimpong, WB</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://www.yelbong.org" target="_blank" class="social-link">Website</a>
+                        <a href="https://yelbong.com" target="_blank" class="social-link">Adventure</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Nature of Yelbong Homestay. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">&times;</button>
+        <button class="lightbox-prev" id="lightboxPrev">&#8249;</button>
+        <button class="lightbox-next" id="lightboxNext">&#8250;</button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImage">
+            <div class="lightbox-caption" id="lightboxCaption"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
